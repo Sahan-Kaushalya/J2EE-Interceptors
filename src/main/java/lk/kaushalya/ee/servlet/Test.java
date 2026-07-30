@@ -17,6 +17,9 @@ public class Test extends HttpServlet {
     private UserSessionBean userSessionBean;
     @Override
     protected void service(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-       userSessionBean.doAction("Sahan Kaushalya",22);
+        System.out.println("Test servlet service() method called.......");
+        String result = userSessionBean.doAction("Sahan Kaushalya",22);
+        System.out.println("Test servlet service() method ended.......");
+        System.out.println("Result: " + result);
     }
 }
