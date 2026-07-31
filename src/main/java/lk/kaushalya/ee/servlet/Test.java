@@ -21,5 +21,6 @@ public class Test extends HttpServlet {
         String result = userSessionBean.doAction("Sahan Kaushalya",22);
         System.out.println("Test servlet service() method ended.......");
         System.out.println("Result: " + result);
+        System.out.println("===================================================");
     }
 }
