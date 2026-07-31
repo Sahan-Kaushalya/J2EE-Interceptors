@@ -34,6 +34,11 @@ public class TestInterceptor {
     @AroundInvoke
     public Object m(InvocationContext ic) throws Exception {
         System.out.println("TestInterceptor m() method started.......");
+        Object[] parameters = ic.getParameters();
+        for (Object parameter : parameters) {
+            System.out.println("Parameter: " + parameter);
+        }
+        parameters[0] ="Ishara";
         Object process = ic.proceed();
         System.out.println("TestInterceptor m() method ended.......");
         return process;
